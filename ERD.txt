@@ -1,0 +1,49 @@
+erDiagram
+
+ADMIN {
+    int Admin_ID PK
+    string Name
+    string Email
+    string Password
+    string Contact_Number
+}
+
+LOCATION {
+    int Location_ID PK
+    string Location_Name
+    string Address
+    string City
+    date Date_Installed
+}
+
+PISOWIFI_MACHINE {
+    int Machine_ID PK
+    string Machine_Name
+    string IP_Address
+    string Status
+    date Installation_Date
+    int Location_ID FK
+}
+
+TRANSACTION {
+    int Transaction_ID PK
+    int Machine_ID FK
+    datetime Time_Start
+    datetime Time_End
+    float Amount
+    date Date
+}
+
+MONITORING_LOG {
+    int Log_ID PK
+    int Machine_ID FK
+    string Status
+    float Data_Usage
+    int Active_Users
+    date Date_Record
+}
+
+ADMIN ||--o{ PISOWIFI_MACHINE : manages
+LOCATION ||--o{ PISOWIFI_MACHINE : installed_at
+PISOWIFI_MACHINE ||--o{ TRANSACTION : records
+PISOWIFI_MACHINE ||--o{ MONITORING_LOG : generates
