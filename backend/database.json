@@ -1,0 +1,37 @@
+{
+  "locations": [
+    {
+      "id": 1,
+      "name": "Main Office",
+      "address": "123 Tech St",
+      "city": "Manila",
+      "dateInstalled": "2025-01-01"
+    },
+    {
+      "id": 1773632676815,
+      "name": "jane",
+      "address": "sta cruz",
+      "city": "dinagat",
+      "dateInstalled": "feb 23, 2025"
+    },
+    {
+      "id": 1773632992768,
+      "name": "hana",
+      "address": "don ruben",
+      "city": "dinagat islands",
+      "dateInstalled": "march 15 2025"
+    }
+  ],
+  "machines": [],
+  "admins": [
+    {
+      "id": 1773907709994,
+      "name": "Bai Junry",
+      "email": "baijunry@gmal.com",
+      "password": "baijunry",
+      "contact_number": "09703834984"
+    }
+  ],
+  "transactions": [],
+  "logs": []
+}
